@@ -168,6 +168,55 @@ Copyright (c) 2026. All rights reserved.
 This is proprietary software, published for viewing and personal study only. You may not use, run,
 copy, modify, share or distribute it, commercially or otherwise, without prior written permission
 from the copyright holder. See [LICENSE](LICENSE) for the full terms.
+# Van Shakti Vaani: Telegram Bot (Make.com Flow)
+
+A simple Telegram chatbot that helps tribal women forest produce collectors in Chhattisgarh. It answers questions on official MSP rates, harvesting tips, value-added products, selling rules and where to sell, in short and simple Hindi.
+
+Built by a non-coder, using only free tools and no programming.
+
+**Author:** Sujata Singh
+
+---
+
+## How it works
+
+A collector sends a question to the Telegram bot. The bot passes it to Gemini AI, which answers only from the checked Van Shakti Vaani knowledge base. The answer comes back in the same chat.
+
+The Make.com scenario has only 3 boxes:
+
+| Step | Make.com module | What it does |
+| --- | --- | --- |
+| 1 | **Telegram Bot: Watch Updates** | Waits for a new message from the collector |
+| 2 | **Google Gemini AI: Generate a response** | Reads the question and writes a short answer using the instructions and knowledge base placed in the prompt |
+| 3 | **Telegram Bot: Send a Text Message** | Sends the answer back to the same chat |
+
+## Rules given to the AI (system instructions)
+
+- Reply in simple, everyday Hindi (Devanagari). If the person writes in English, reply in simple English.
+- Keep every answer to 2 or 3 short sentences. No long lists and no difficult words.
+- Give prices in Rs per kg.
+- Answer only from the information in the prompt. Never use outside knowledge for prices, rules, schemes or contacts.
+- If the answer is not in the knowledge base, say so kindly instead of guessing.
+- Never invent prices or private trader phone numbers.
+
+## Free tools used
+
+Telegram (BotFather), Make.com (free plan), Google AI Studio (Gemini), Google Sheets
+
+## How to set it up
+
+1. Create a bot in Telegram using **@BotFather** and copy the token.
+2. Get a free Gemini API key from **Google AI Studio**.
+3. In Make.com, add the 3 modules above and connect them in a line.
+4. Paste the system instructions and knowledge base into the Gemini module.
+5. Click **Save**, then switch the scenario **ON** (set to run immediately). Do not use "Run once", as it listens for only one message.
+6. Send a few test questions to your bot on Telegram.
+
+## Please note
+
+- The bot token and API keys are **not** stored in this repository. Keep them private.
+- This is an academic prototype. It has not yet been tested with collectors.
+- Rates and selling rules should be checked against the CGMFPFED before any real use.
 
 ## Disclaimer
 
