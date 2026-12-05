@@ -5,7 +5,7 @@ can ask, by voice or by tapping, for official support prices, work out what a ha
 find Self-Help Groups (SHGs) to sell through, and locate the nearest collection centre.
 
 Every price, phone number and address comes from the official CGMFPFED website
-(<https://www.cgmfpfed.org/new/>). The language model only phrases answers from retrieved
+(<https://www.cgmfpfed.org/new/>), TRIFED website (<https://trifed.tribal.gov.in/>) The language model only phrases answers from retrieved
 records. It never generates prices, contacts or arithmetic. Questions outside that data are
 declined politely in Hindi.
 
